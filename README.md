@@ -1,27 +1,38 @@
-Notes API
+# Notes API
 
-A professional backend Notes API built using FastAPI, SQLAlchemy, and SQLite following clean backend architecture principles such as Dependency Injection and Service Layer Pattern.
+A simple backend Notes API built using FastAPI, SQLAlchemy ORM, and SQLite following clean backend architecture principles.
 
-Features
-Create Notes
-Read Notes
-Update Notes
-Delete Notes
-Request & Response Validation using Pydantic
-SQLite Database Integration
-SQLAlchemy ORM
-Dependency Injection using Depends()
-Service Layer Architecture
-Clean Modular Folder Structure
-Automatic Swagger API Documentation
-Tech Stack
-Python
-FastAPI
-SQLAlchemy ORM
-SQLite
-Pydantic
-Uvicorn
-Project Structure
+---
+
+# Features
+
+- Create Notes
+- Read Notes
+- Update Notes
+- Delete Notes
+- SQLite Database Integration
+- SQLAlchemy ORM
+- Pydantic Validation
+- Dependency Injection
+- Service Layer Architecture
+- Swagger API Documentation
+
+---
+
+# Tech Stack
+
+- Python
+- FastAPI
+- SQLAlchemy
+- SQLite
+- Pydantic
+- Uvicorn
+
+---
+
+# Project Structure
+
+```text
 notes_api/
 │
 ├── main.py
@@ -47,123 +58,129 @@ notes_api/
 ├── requirements.txt
 │
 └── .gitignore
-Architecture Overview
+```
 
-This project follows layered backend architecture:
+---
 
-Client Request
-      ↓
-Routes Layer
-      ↓
-Pydantic Validation
-      ↓
-Dependency Injection
-      ↓
-Service Layer
-      ↓
-SQLAlchemy ORM
-      ↓
-SQLite Database
-Key Concepts Implemented
-FastAPI Routing
-APIRouter
-HTTP Methods
-Status Codes
-Request Handling
-Pydantic Schemas
-Request Validation
-Response Models
-Type Safety
-from_attributes=True
-SQLAlchemy ORM
-ORM Models
-Database Sessions
-Table Creation
-CRUD Operations
-Dependency Injection
-Reusable Database Session
-Depends(get_db)
-Automatic Session Cleanup
-Service Layer
-Business Logic Separation
-Clean Architecture
-Reusable Database Operations
-Installation & Setup
-1. Clone Repository
+# Installation
+
+## Clone Repository
+
+```bash
 git clone <your-github-repo-link>
-2. Navigate Into Project
+```
+
+---
+
+## Navigate To Project
+
+```bash
 cd Notes_API
-3. Create Virtual Environment
-Windows
+```
+
+---
+
+## Create Virtual Environment
+
+### Windows
+
+```bash
 python -m venv venv
-4. Activate Virtual Environment
-Windows
+```
+
+---
+
+## Activate Virtual Environment
+
+### Windows
+
+```bash
 venv\Scripts\activate
-5. Install Dependencies
+```
+
+---
+
+## Install Dependencies
+
+```bash
 pip install -r requirements.txt
-Run The Server
+```
+
+---
+
+# Run Server
+
+```bash
 uvicorn main:app --reload
+```
 
 Server runs on:
 
+```text
 http://127.0.0.1:8000
-Swagger Documentation
+```
 
-FastAPI automatically generates interactive API documentation.
+---
+
+# Swagger Documentation
 
 Open:
 
+```text
 http://127.0.0.1:8000/docs
-Example Request
-Create Note
-POST /notes/
+```
+
+---
+
+# Example Request
+
+## POST /notes/
+
+```json
 {
   "title": "FastAPI",
   "content": "Learning SQLAlchemy ORM"
 }
-Example Response
+```
+
+---
+
+# Example Response
+
+```json
 {
   "id": 1,
   "title": "FastAPI",
   "content": "Learning SQLAlchemy ORM"
 }
-Database
+```
 
-This project uses SQLite database:
+---
 
-notes.db
+# Concepts Learned
 
-Tables are automatically created using:
+- CRUD APIs
+- FastAPI Routing
+- SQLAlchemy ORM
+- SQLite Integration
+- Dependency Injection
+- Service Layer Pattern
+- Pydantic Validation
+- Database Sessions
+- Clean Backend Architecture
 
-Base.metadata.create_all(bind=engine)
-Concepts Learned From This Project
-CRUD API Development
-Backend Architecture
-SQL vs ORM
-SQLAlchemy ORM
-SQLite Integration
-Dependency Injection
-Session Management
-Service Layer Pattern
-Request/Response Validation
-API Documentation
-Modular Backend Design
-Future Improvements
-User Authentication (JWT)
-PostgreSQL Integration
-Async Database Support
-Alembic Migrations
-Docker Support
-Search & Filtering
-Pagination
-Role-Based Access Control
-Author
+---
 
-Developed as a backend learning project to deeply understand:
+# Future Improvements
 
-FastAPI
-Database Integration
-ORM Concepts
-Clean Backend Architecture
-Dependency Injection
-Professional API Design
+- Authentication & JWT
+- PostgreSQL Integration
+- Async Support
+- Docker Deployment
+- Pagination & Filtering
+
+---
+
+# Author
+
+Backend learning project built to understand FastAPI, ORM, Database Integration, and Clean Architecture.
