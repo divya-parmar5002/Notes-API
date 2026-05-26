@@ -1,4 +1,4 @@
-# Notes API
+# ArchFlow
 
 A simple backend ArchFlow built using FastAPI, SQLAlchemy ORM, and SQLite following clean backend architecture principles.
 
