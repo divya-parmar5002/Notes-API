@@ -1,6 +1,6 @@
 # Notes API
 
-A simple backend Notes API built using FastAPI, SQLAlchemy ORM, and SQLite following clean backend architecture principles.
+A simple backend ArchFlow built using FastAPI, SQLAlchemy ORM, and SQLite following clean backend architecture principles.
 
 ---
 
